@@ -1,0 +1,3 @@
+description
+3DU .... 
+scalars jako behavioralni zjisteni z mereni
